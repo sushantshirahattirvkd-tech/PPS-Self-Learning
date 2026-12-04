@@ -10,7 +10,7 @@
 •Academic Year: 2026-2027
 
 •GitHub:
-https://github.com/username/PPS-Self-Learning
+https://github.com/sushantshirahattirvkd/PPS-Self-Learning
 
 📁 Repository Structure
 •assignment1_a.c - Syntax error fix (missing ; and &)
