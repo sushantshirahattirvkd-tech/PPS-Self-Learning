@@ -24,3 +24,7 @@ https://github.com/sushantshirahattirvkd-tech/PPS-Self-Learning.git
 •assignment3.c - Multiple Student Records Handling via Loops
 
 •assignment5.c - AI-commented version of Assignment 3
+
+▶️ How to Run
+gcc assignment2.c -o assignment2
+./assignment2
